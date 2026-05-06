@@ -1,4 +1,5 @@
 let menu;
+// do while, ele é utilizado da seguinte maneira: do - executa pelo menos uma vez; while - faça enquanto.
 do {
     menu = Number(prompt(`1 - Inserir produto
 2 - Listar produto
